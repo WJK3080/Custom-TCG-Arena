@@ -47,7 +47,8 @@
           "id": "Slumber",
           "name": "Slumber Marker",
           "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/SlumberIMG.jpg"
-        },
+        }
+        ],  
       "sections": {
         "layout": {
           "direction": "column",
