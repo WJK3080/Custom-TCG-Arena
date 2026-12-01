@@ -30,22 +30,22 @@
         {
           "id": "Seal",
           "name": "Seal Counter",
-          "image": "https://valcur.github.io/TCG-Arena-MTG/Images/Tokens/Orange.png"
+          "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/SealIMG.jpg"
         },
         {
           "id": "Rite",
           "name": "Rite Counter",
-          "image": "https://valcur.github.io/TCG-Arena-MTG/Images/Tokens/Green.png"
+          "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/RiteIMG.jpg"
         },
         {
           "id": "Binding",
           "name": "Binding Counter",
-          "image": "https://valcur.github.io/TCG-Arena-MTG/Images/Tokens/Blue.png"
+          "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/BindingIMG.jpg"
         },
         {
           "id": "Slumber",
           "name": "Slumber Marker",
-          "image": "https://valcur.github.io/TCG-Arena-MTG/Images/Tokens/Blue.png"
+          "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/SlumberIMG.jpg"
         },
       "sections": {
         "layout": {
