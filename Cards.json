@@ -350,7 +350,7 @@
         "theme": "Horror",
         "marked": "None",
         "cost": 0,
-        "tokens": [ "SHADOW" ]
+        "tokens": [ "SHADOW" ],
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ShadowsInTheCornersIMG.jpg"
       }
     },
