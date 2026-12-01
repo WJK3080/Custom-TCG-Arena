@@ -1,5 +1,6 @@
 {
   "name": "My Card Game",
+  "menuBackgroundImage": "https://wjk3080.github.io/Custom-TCG-Arena/TCG_Assets/Hannibal.png",
   "deckBuilding": {
     "mainFilters": ["type", "theme", "marked"],
     "formats": [
