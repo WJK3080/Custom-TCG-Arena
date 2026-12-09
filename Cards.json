@@ -720,5 +720,113 @@
     "theme": "Investigation",
     "marked": "None",
     "cost": 0
+  },
+  "RESOURCEFULPI": {
+    "id": "RESOURCEFULPI",
+    "face": {
+      "front": {
+        "name": { "name": "Resourceful P.I." },
+        "type": "Ally",
+        "theme": "Investigation",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ResourcefulPIIMG.jpg"
+      }
+    },
+    "name": "Resourceful P.I.",
+    "type": "Ally",
+    "theme": "Investigation",
+    "marked": "None",
+    "cost": 0
+  },
+  "FLASHLIGHT": {
+    "id": "FLASHLIGHT",
+    "face": {
+      "front": {
+        "name": { "name": "Flashlight" },
+        "type": "Equipment",
+        "theme": "Investigation",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/FlashlightIMG.jpg"
+      }
+    },
+    "name": "Flashlight",
+    "type": "Equipment",
+    "theme": "Investigation",
+    "marked": "None",
+    "cost": 0
+  },
+  "RITUALDAGGER": {
+    "id": "RITUALDAGGER",
+    "face": {
+      "front": {
+        "name": { "name": "Ritual Dagger" },
+        "type": "Equipment",
+        "theme": "Occult",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/RitualDaggerIMG.jpg"
+      }
+    },
+    "name": "Ritual Dagger",
+    "type": "Equipment",
+    "theme": "Occult",
+    "marked": "None",
+    "cost": 0
+  },
+  "NIGHTWATCH": {
+    "id": "NIGHTWATCH",
+    "face": {
+      "front": {
+        "name": { "name": "Night Watch" },
+        "type": "Ongoing",
+        "theme": "Investigation",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/NightWatchIMG.jpg"
+      }
+    },
+    "name": "Night Watch",
+    "type": "Ongoing",
+    "theme": "Investigation",
+    "marked": "None",
+    "cost": 0
+  },
+  "EXPOSECONSPIRACY": {
+    "id": "EXPOSECONSPIRACY",
+    "face": {
+      "front": {
+        "name": { "name": "Expose Conspiracy" },
+        "type": "Event",
+        "theme": "Investigation",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ExposeConspiracyIMG.jpg"
+      }
+    },
+    "name": "Expose Conspiracy",
+    "type": "Event",
+    "theme": "Investigation",
+    "marked": "None",
+    "cost": 0
+  },
+  "NOETICINQUISITOR": {
+    "id": "NOETICINQUISITOR",
+    "face": {
+      "front": {
+        "name": { "name": "Noetic Inquisitor" },
+        "type": "Ally",
+        "theme": "Madness",
+        "marked": "None",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/NoeticInquisitorIMG.jpg"
+      }
+    },
+    "name": "Noetic Inquisitor",
+    "type": "Ally",
+    "theme": "Madness",
+    "marked": "None",
+    "cost": 0
   }
 }
