@@ -34,6 +34,11 @@
           "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/SealIMG.jpg"
         },
         {
+          "id": "Counter",
+          "name": "Counter",
+          "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/CounterIMG.jpg"
+        },
+        {
           "id": "Rite",
           "name": "Rite Counter",
           "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/RiteIMG.jpg"
