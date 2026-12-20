@@ -373,7 +373,7 @@
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ShadowIMG.jpg"
       }
     },
-    "name": "Shadows In The Corners",
+    "name": "Shadow",
     "type": "Ally",
     "theme": "Horror",
     "marked": "None",
@@ -827,6 +827,461 @@
     "type": "Ally",
     "theme": "Madness",
     "marked": "None",
+    "cost": 0
+  },
+  "ACTION": {
+    "id": "ACTION",
+    "face": {
+      "front": {
+        "name": { "name": "Action" },
+        "type": "Action",
+        "theme": "None",
+        "marked": "None",
+        "cost": 0,
+        "isToken": true,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ActionIMG.jpg"
+      }
+    },
+    "name": "Action",
+    "type": "Action",
+    "theme": "None",
+    "marked": "None",
+    "cost": 0
+  },
+  "ACTIONTOKEN": {
+    "id": "ACTIONTOKEN",
+    "face": {
+      "front": {
+        "name": { "name": "Action Token" },
+        "type": "Action",
+        "theme": "None",
+        "marked": "None",
+        "cost": 0,
+        "isToken": true,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ActionTokenIMG.jpg"
+      }
+    },
+    "name": "Action Token",
+    "type": "Action",
+    "theme": "None",
+    "marked": "None",
+    "cost": 0
+  },
+  "CAGEDSPECIMEN": {
+    "id": "CAGEDSPECIMEN",
+    "face": {
+      "front": {
+        "name": { "name": "Caged Specimen" },
+        "type": "Clue",
+        "theme": "Horror",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/CagedSpecimenIMG.jpg"
+      }
+    },
+    "name": "Caged Specimen",
+    "type": "Clue",
+    "theme": "Horror",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "BIOSAMPLE": {
+    "id": "BIOSAMPLE",
+    "face": {
+      "front": {
+        "name": { "name": "Biosample" },
+        "type": "Equipment",
+        "theme": "Investigation",
+        "marked": "None",
+        "cost": 0,
+        "isToken": true,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/BiosampleIMG.jpg"
+      }
+    },
+    "name": "Biosample",
+    "type": "Equipment",
+    "theme": "Investigation",
+    "marked": "None",
+    "cost": 0
+  },
+  "COMPLETEDTRANSLATION": {
+    "id": "COMPLETEDTRANSLATION",
+    "face": {
+      "front": {
+        "name": { "name": "Completed Translation" },
+        "type": "Event",
+        "theme": "Investigation",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/CompletedTranslationIMG.jpg"
+      }
+    },
+    "name": "Completed Translation",
+    "type": "Event",
+    "theme": "Investigation",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "IRISGATELENS": {
+    "id": "IRISGATELENS",
+    "face": {
+      "front": {
+        "name": { "name": "Irisgate Lens" },
+        "type": "Equipment",
+        "theme": "Occult",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/IrisgateLensIMG.jpg"
+      }
+    },
+    "name": "Irisgate Lens",
+    "type": "Equipment",
+    "theme": "Occult",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "RELENTLESSRESEARCHER": {
+    "id": "RELENTLESSRESEARCHER",
+    "face": {
+      "front": {
+        "name": { "name": "Relentless Researcher" },
+        "type": "Ally",
+        "theme": "Investigation",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/RelentlessResearcherIMG.jpg"
+      }
+    },
+    "name": "Relentless Researcher",
+    "type": "Ally",
+    "theme": "Investigation",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "PROFANEINVOCATION": {
+    "id": "PROFANEINVOCATION",
+    "face": {
+      "front": {
+        "name": { "name": "Profane Invocation" },
+        "type": "Event",
+        "theme": "Occult",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ProfaneInvocationIMG.jpg"
+      }
+    },
+    "name": "Profane Invocation",
+    "type": "Event",
+    "theme": "Occult",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "GATEKEYOFTHEIRIS": {
+    "id": "GATEKEYOFTHEIRIS",
+    "face": {
+      "front": {
+        "name": { "name": "Gatekey Of The Iris" },
+        "type": "Equipment",
+        "theme": "Investigation",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/GatekeyOfTheIrisIMG.jpg"
+      }
+    },
+    "name": "Gatekey Of The Iris",
+    "type": "Equipment",
+    "theme": "Investigation",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "IRISGATEKEYHOLDER": {
+    "id": "IRISGATEKEYHOLDER",
+    "face": {
+      "front": {
+        "name": { "name": "Irisgate Keyholder" },
+        "type": "Ally",
+        "theme": "Investigation",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/IrisgateKeyholderIMG.jpg"
+      }
+    },
+    "name": "Irisgate Keyholder",
+    "type": "Ally",
+    "theme": "Investigation",
+    "marked": "Iris Key",
+    "cost": 0
+  },
+  "KINGSREMAINS": {
+    "id": "KINGSREMAIN",
+    "face": {
+      "front": {
+        "name": { "name": "King's Remains" },
+        "type": "Equipment",
+        "theme": "Madness",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "isToken": true,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/KingsRemainsIMG.jpg"
+      }
+    },
+    "name": "King's Remains",
+    "type": "Equipment",
+    "theme": "Madness",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "CARCOSANDREAMS": {
+    "id": "CARCOSANDREAMS",
+    "face": {
+      "front": {
+        "name": { "name": "Carcosan Dreams" },
+        "type": "Ritual",
+        "theme": "Horror",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/CarcosanDreamsIMG.jpg"
+      }
+    },
+    "name": "Carcosan Dreams",
+    "type": "Ritual",
+    "theme": "Horror",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "OBSESSEDPAINTER": {
+    "id": "OBSESSEDPAINTER",
+    "face": {
+      "front": {
+        "name": { "name": "Obsessed Painter" },
+        "type": "Ally",
+        "theme": "Madness",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ObsessedPainterIMG.jpg"
+      }
+    },
+    "name": "Obsessed Painter",
+    "type": "Ally",
+    "theme": "Madness",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "ENTHRALLINGLANDSCAPE": {
+    "id": "ENTHRALLINGLANDSCAPE",
+    "face": {
+      "front": {
+        "name": { "name": "Enthralling Landscape" },
+        "type": "Clue",
+        "theme": "Occult",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/EnthrallingLandscapeIMG.jpg"
+      }
+    },
+    "name": "Enthralling Landscape",
+    "type": "Clue",
+    "theme": "Occult",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "SOURCELESSDIRGE": {
+    "id": "SOURCELESSDIRGE",
+    "face": {
+      "front": {
+        "name": { "name": "Sourceless Dirge" },
+        "type": "Event",
+        "theme": "Madness",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/SourcelessDirgeIMG.jpg"
+      }
+    },
+    "name": "Sourceless Dirge",
+    "type": "Event",
+    "theme": "Madness",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "FRENZIEDPLAYWRIGHT": {
+    "id": "FRENZIEDPLAYWRIGHT",
+    "face": {
+      "front": {
+        "name": { "name": "Frenzied Playwright" },
+        "type": "Ally",
+        "theme": "Madness",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/FrenziedPlaywrightIMG.jpg"
+      }
+    },
+    "name": "Frenzied Playwright",
+    "type": "Ally",
+    "theme": "Madness",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "FEVEREDINSPIRATION": {
+    "id": "FEVEREDINSPIRATION",
+    "face": {
+      "front": {
+        "name": { "name": "Fevered Inspiration" },
+        "type": "Event",
+        "theme": "Investigation",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/FeveredInspirationIMG.jpg"
+      }
+    },
+    "name": "Fevered Inspiration",
+    "type": "Event",
+    "theme": "Investigation",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "THEYELLOWSIGN": {
+    "id": "THEYELLOWSIGN",
+    "face": {
+      "front": {
+        "name": { "name": "The Yellow Sign" },
+        "type": "Equipment",
+        "theme": "Occult",
+        "marked": "King In Yellow",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/TheYellowSignIMG.jpg"
+      }
+    },
+    "name": "The Yellow Sign",
+    "type": "Equipment",
+    "theme": "Occult",
+    "marked": "King In Yellow",
+    "cost": 0
+  },
+  "CTHULHUSRISING": {
+    "id": "CTHULHUSRISING",
+    "face": {
+      "front": {
+        "name": { "name": "Cthulhu's Rising" },
+        "type": "Ongoing",
+        "theme": "Horror",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "isToken": true,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/CthulhusRisingIMG.jpg"
+      }
+    },
+    "name": "Cthulhu's Rising",
+    "type": "Ongoing",
+    "theme": "Horror",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "STRANGEIDOL": {
+    "id": "STRANGEIDOL",
+    "face": {
+      "front": {
+        "name": { "name": "Strange Idol" },
+        "type": "Clue",
+        "theme": "Occult",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/StrangeIdolIMG.jpg"
+      }
+    },
+    "name": "Strange Idol",
+    "type": "Clue",
+    "theme": "Occult",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "UNEARTHEDCITY": {
+    "id": "UNEARTHEDCITY",
+    "face": {
+      "front": {
+        "name": { "name": "Unearthed City" },
+        "type": "Event",
+        "theme": "Investigation",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/UnearthedCityIMG.jpg"
+      }
+    },
+    "name": "Unearthed City",
+    "type": "Event",
+    "theme": "Investigation",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "CULTOFCTHULHUSTIRS": {
+    "id": "CULTOFCTHULHUSTIRS",
+    "face": {
+      "front": {
+        "name": { "name": "Cult Of Cthulhu Stirs" },
+        "type": "Ongoing",
+        "theme": "Occult",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/CultOfCthulhuStirsIMG.jpg"
+      }
+    },
+    "name": "Cult Of Cthulhu Stirs",
+    "type": "Ongoing",
+    "theme": "Occult",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "INVOKETHEDREAMER": {
+    "id": "INVOKETHEDREAMER",
+    "face": {
+      "front": {
+        "name": { "name": "Invoke The Dreamer" },
+        "type": "Ritual",
+        "theme": "Occult",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/InvokeTheDreamerIMG.jpg"
+      }
+    },
+    "name": "Invoke The Dreamer",
+    "type": "Ritual",
+    "theme": "Occult",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "LURKINGDEEPONE": {
+    "id": "LURKINGDEEPONE",
+    "face": {
+      "front": {
+        "name": { "name": "Lurking Deep One" },
+        "type": "Ally",
+        "theme": "Horror",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/LurkingDeepOneIMG.jpg"
+      }
+    },
+    "name": "Lurking Deep One",
+    "type": "Ally",
+    "theme": "Horror",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
+  "CELESTIALALIGNMENT": {
+    "id": "CELESTIALALIGNMENT",
+    "face": {
+      "front": {
+        "name": { "name": "Celestial Alignment" },
+        "type": "Event",
+        "theme": "Horror",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/CelestialAlignmentIMG.jpg"
+      }
+    },
+    "name": "Celestial Alignment",
+    "type": "Event",
+    "theme": "Horror",
+    "marked": "Cthulhu",
     "cost": 0
   }
 }
