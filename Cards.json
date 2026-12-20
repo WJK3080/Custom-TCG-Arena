@@ -343,6 +343,7 @@
   },
   "SHADOWSINTHECORNERS": {
     "id": "SHADOWSINTHECORNERS",
+    "tokens": ["SHADOW"],
     "face": {
       "front": {
         "name": { "name": "Shadows In The Corners" },
@@ -350,7 +351,6 @@
         "theme": "Horror",
         "marked": "None",
         "cost": 0,
-        "tokens": ["SHADOW"],
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/ShadowsInTheCornersIMG.jpg"
       }
     },
@@ -362,6 +362,7 @@
   },
   "SHADOW": {
     "id": "SHADOW",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "Shadow" },
@@ -369,7 +370,6 @@
         "theme": "Horror",
         "marked": "None",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ShadowIMG.jpg"
       }
     },
@@ -435,6 +435,7 @@
   },
   "GOODNIGHTSREST": {
     "id": "GOODNIGHTSREST",
+    "tokens": ["ACTIONTOKEN"],
     "face": {
       "front": {
         "name": { "name": "Good Night’s Rest" },
@@ -831,6 +832,7 @@
   },
   "ACTION": {
     "id": "ACTION",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "Action" },
@@ -838,7 +840,6 @@
         "theme": "None",
         "marked": "None",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ActionIMG.jpg"
       }
     },
@@ -850,6 +851,7 @@
   },
   "ACTIONTOKEN": {
     "id": "ACTIONTOKEN",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "Action Token" },
@@ -857,7 +859,6 @@
         "theme": "None",
         "marked": "None",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/ActionTokenIMG.jpg"
       }
     },
@@ -887,6 +888,7 @@
   },
   "BIOSAMPLE": {
     "id": "BIOSAMPLE",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "Biosample" },
@@ -894,7 +896,6 @@
         "theme": "Investigation",
         "marked": "None",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/BiosampleIMG.jpg"
       }
     },
@@ -1014,6 +1015,7 @@
   },
   "KINGSREMAINS": {
     "id": "KINGSREMAIN",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "King's Remains" },
@@ -1021,7 +1023,6 @@
         "theme": "Madness",
         "marked": "King In Yellow",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/KingsRemainsIMG.jpg"
       }
     },
@@ -1033,6 +1034,7 @@
   },
   "CARCOSANDREAMS": {
     "id": "CARCOSANDREAMS",
+    "tokens": ["KINGSREMAINS"],
     "face": {
       "front": {
         "name": { "name": "Carcosan Dreams" },
@@ -1069,6 +1071,7 @@
   },
   "ENTHRALLINGLANDSCAPE": {
     "id": "ENTHRALLINGLANDSCAPE",
+    "tokens": ["KINGSREMAINS"],
     "face": {
       "front": {
         "name": { "name": "Enthralling Landscape" },
@@ -1105,6 +1108,7 @@
   },
   "FRENZIEDPLAYWRIGHT": {
     "id": "FRENZIEDPLAYWRIGHT",
+    "tokens": ["KINGSREMAINS"],
     "face": {
       "front": {
         "name": { "name": "Frenzied Playwright" },
@@ -1159,6 +1163,7 @@
   },
   "CTHULHUSRISING": {
     "id": "CTHULHUSRISING",
+    "isToken": true,
     "face": {
       "front": {
         "name": { "name": "Cthulhu's Rising" },
@@ -1166,7 +1171,6 @@
         "theme": "Horror",
         "marked": "Cthulhu",
         "cost": 0,
-        "isToken": true,
         "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/Tokens/CthulhusRisingIMG.jpg"
       }
     },
@@ -1178,6 +1182,7 @@
   },
   "STRANGEIDOL": {
     "id": "STRANGEIDOL",
+    "tokens": ["CTHULHUSRISING"],
     "face": {
       "front": {
         "name": { "name": "Strange Idol" },
@@ -1214,6 +1219,7 @@
   },
   "CULTOFCTHULHUSTIRS": {
     "id": "CULTOFCTHULHUSTIRS",
+    "tokens": ["CTHULHUSRISING"],
     "face": {
       "front": {
         "name": { "name": "Cult Of Cthulhu Stirs" },
