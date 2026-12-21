@@ -1013,6 +1013,24 @@
     "marked": "Iris Key",
     "cost": 0
   },
+  "SUMMONTHEARCHIVIST": {
+    "id": "SUMMONTHEARCHIVIST",
+    "face": {
+      "front": {
+        "name": { "name": "Summon The Archivist" },
+        "type": "Ritual",
+        "theme": "Horror",
+        "marked": "Iris Key",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/SummonTheArchivistIMG.jpg"
+      }
+    },
+    "name": "Summon The Archivist",
+    "type": "Ritual",
+    "theme": "Horror",
+    "marked": "Iris Key",
+    "cost": 0
+  },
   "KINGSREMAINS": {
     "id": "KINGSREMAIN",
     "isToken": true,
