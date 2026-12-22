@@ -1148,7 +1148,7 @@
     "face": {
       "front": {
         "name": { "name": "Fevered Inspiration" },
-        "type": "Event",
+        "type": "Clue",
         "theme": "Investigation",
         "marked": "King In Yellow",
         "cost": 0,
@@ -1156,7 +1156,7 @@
       }
     },
     "name": "Fevered Inspiration",
-    "type": "Event",
+    "type": "Clue",
     "theme": "Investigation",
     "marked": "King In Yellow",
     "cost": 0
