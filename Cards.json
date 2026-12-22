@@ -1290,6 +1290,24 @@
     "marked": "Cthulhu",
     "cost": 0
   },
+  "SEEKTHEDREAMER": {
+    "id": "SEEKTHEDREAMER",
+    "face": {
+      "front": {
+        "name": { "name": "Seek The Dreamer" },
+        "type": "Clue",
+        "theme": "Investigation",
+        "marked": "Cthulhu",
+        "cost": 0,
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/SeekTheDreamerIMG.jpg"
+      }
+    },
+    "name": "Seek The Dreamer",
+    "type": "Clue",
+    "theme": "Investigation",
+    "marked": "Cthulhu",
+    "cost": 0
+  },
   "CELESTIALALIGNMENT": {
     "id": "CELESTIALALIGNMENT",
     "face": {
