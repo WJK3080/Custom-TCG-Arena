@@ -1161,19 +1161,19 @@
     "marked": "King In Yellow",
     "cost": 0
   },
-  "THEYELLOWSIGN": {
-    "id": "THEYELLOWSIGN",
+  "YELLOWSIGN": {
+    "id": "YELLOWSIGN",
     "face": {
       "front": {
-        "name": { "name": "The Yellow Sign" },
+        "name": { "name": "Yellow Sign" },
         "type": "Equipment",
         "theme": "Occult",
         "marked": "King In Yellow",
         "cost": 0,
-        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/TheYellowSignIMG.jpg"
+        "image": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/YellowSignIMG.jpg"
       }
     },
-    "name": "The Yellow Sign",
+    "name": "Yellow Sign",
     "type": "Equipment",
     "theme": "Occult",
     "marked": "King In Yellow",
