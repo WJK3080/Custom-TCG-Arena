@@ -22,7 +22,7 @@
       "beforeGameStart": {
         "chooseAnotherStartingPlayer": true,
         "initialBoardSetup": [
-          { "drawFromTop": "Deck", "count": 3, "destination": "Prize" }
+          { "createCardId": "ACTION", "count": 2, "destination": "Mana" }
         ]
       },
       "newTurn": { 
