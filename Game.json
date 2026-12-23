@@ -1,6 +1,6 @@
 {
   "name": "My Card Game",
-  "menuBackgroundImage": "https://wjk3080.github.io/Custom-TCG-Arena/TCG_Assets/Hannibal.png",
+  "menuBackgroundImage": "https://wjk3080.github.io/Custom-TCG-Arena/TCG_Assets/CthulhuBackground.png",
   "deckBuilding": {
     "mainFilters": ["type", "theme", "marked"],
     "formats": [
@@ -69,6 +69,11 @@
       }
     }
   },
+  "beforeGameStart": {
+  "initialBoardSetup": [
+    { "createCardId": "ACTION", "count": 2, "destination": "Mana" }
+  ]
+},
   "cards": {
     "dataUrl": "https://wjk3080.github.io/Custom-TCG-Arena/Cards.json",
     "cardBack": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/TempCardBackIMG.jpg"
