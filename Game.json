@@ -20,7 +20,10 @@
         "startingHandSize": 5 
       },
       "beforeGameStart": {
-        "chooseAnotherStartingPlayer": true
+        "chooseAnotherStartingPlayer": true,
+        "initialBoardSetup": [
+          { "drawFromTop": "Deck", "count": 3, "destination": "Prize" }
+        ]
       },
       "newTurn": { 
         "drawOnStart": false,
@@ -69,11 +72,6 @@
       }
     }
   },
-  "beforeGameStart": {
-  "initialBoardSetup": [
-    { "createCardId": "ACTION", "count": 2, "destination": "Mana" }
-  ]
-},
   "cards": {
     "dataUrl": "https://wjk3080.github.io/Custom-TCG-Arena/Cards.json",
     "cardBack": "https://wjk3080.github.io/Custom-TCG-Arena/CustomCardsIMG/TempCardBackIMG.jpg"
